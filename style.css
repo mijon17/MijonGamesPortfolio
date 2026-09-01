@@ -1,52 +1,57 @@
 body {
-font-family: Arial, sans-serif;
-margin: 0;
-background: #111;
-color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #111;
+    color: white;
 }
 
 header {
-text-align: center;
-padding: 50px;
+    text-align: center;
+    padding: 50px;
 }
 
 nav a {
-color: white;
-margin: 10px;
-text-decoration: none;
+    color: white;
+    margin: 10px;
+    text-decoration: none;
 }
 
 section {
-max-width: 1000px;
-margin: auto;
-padding: 40px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px;
 }
 
 .project-container {
-display: grid;
-grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
-gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
 }
 
 .project-card {
-background: #222;
-padding: 20px;
-border-radius: 10px;
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
 }
 
 .project-card img {
-width: 100%;
-border-radius: 5px;
+    width: 100%;
+    border-radius: 5px;
 }
 
 a {
-color: cyan;
+    color: cyan;
 }
 
 footer {
-text-align: center;
-padding: 30px;
+    text-align: center;
+    padding: 30px;
 }
+
+
+/* ========================================
+   Home Button
+======================================== */
 
 .home-button {
     display: inline-block;
@@ -59,6 +64,199 @@ padding: 30px;
     transition: background 0.3s;
 }
 
-    .home-button:hover {
-        background: #b22222;
+.home-button:hover {
+    background: #b22222;
+}
+
+
+/* ========================================
+   Project Hero
+======================================== */
+
+.project-hero {
+    text-align: center;
+}
+
+.project-banner {
+    max-width: 100%;
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+    margin: auto;
+}
+
+
+/* ========================================
+   Project Video
+======================================== */
+
+.project-video {
+    width: 100%;
+    max-width: 1000px;
+    display: block;
+    margin: auto;
+    border-radius: 10px;
+}
+
+
+/* ========================================
+   Skills Used
+======================================== */
+
+.skills-container {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    align-items: flex-start;
+}
+
+.skill {
+    width: 100px;
+    text-align: center;
+}
+
+.skill-icon {
+    width: 70px;
+    height: 70px;
+
+    margin: 0 auto 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #1b1b1b;
+    border: 1px solid #3a3a3a;
+    border-radius: 14px;
+}
+
+.skill-icon img {
+    width: 42px;
+    height: 42px;
+
+    object-fit: contain;
+    display: block;
+}
+
+.skill p {
+    margin: 0;
+    font-size: 14px;
+}
+
+
+/* ========================================
+   Main Components Box
+======================================== */
+
+.project-info-box {
+    background: #1b1b1b;
+    border: 1px solid #2f2f2f;
+    border-radius: 16px;
+
+    padding: 28px 32px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.project-info-box h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.project-info-box ul {
+    margin: 0;
+    padding-left: 22px;
+}
+
+.project-info-box li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+
+/* ========================================
+   Asset Disclaimer
+======================================== */
+
+.asset-disclaimer {
+    background: #171717;
+    border: 1px solid #333333;
+    border-radius: 16px;
+
+    padding: 22px 28px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.asset-disclaimer h2 {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.asset-disclaimer p {
+    margin: 0;
+    line-height: 1.6;
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+
+/* ========================================
+   Development Screenshots
+======================================== */
+
+.screenshot-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.screenshot-grid img {
+    width: 100%;
+    height: 220px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+    display: block;
+}
+
+
+/* ========================================
+   Lists
+======================================== */
+
+section ul {
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   Responsive Design
+======================================== */
+
+@media (max-width: 700px) {
+
+    section {
+        padding: 25px;
     }
+
+    header {
+        padding: 30px 20px;
+    }
+
+    .skills-container {
+        gap: 30px;
+        justify-content: center;
+    }
+
+    .screenshot-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .screenshot-grid img {
+        height: auto;
+    }
+}

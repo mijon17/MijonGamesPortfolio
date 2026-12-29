@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="A custom game engine built from scratch using SDL and C++ by Mijon Mohammed.">
 <title>SDL C++ Game Engine | Mijon — Game Developer Portfolio</title>
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=3">
 </head>
 <body>
 <header class="site-nav">
@@ -83,7 +83,7 @@
   </div>
 </footer>
 <script>
-/* Click-to-fullscreen lightbox for media/gallery images only
+/* Click-to-enlarge lightbox for media/gallery images only
    (.screenshot-grid img or img[data-lightbox]). Banners, card
    thumbnails, skill icons and profile photo are not affected. */
 (function () {
@@ -143,9 +143,6 @@
       else if (e.key === "ArrowLeft") step(-1);
       else if (e.key === "ArrowRight") step(1);
     });
-    document.addEventListener("fullscreenchange", function () {
-      if (!document.fullscreenElement && !overlay.hidden && overlay.dataset.fs === "1") hide();
-    });
   }
   function show(index) {
     current = (index + images.length) % images.length;
@@ -164,29 +161,20 @@
     overlay.hidden = false;
     document.body.classList.add("lightbox-open");
     closeBtn.focus();
-    if (overlay.requestFullscreen) {
-      overlay.dataset.fs = "1";
-      var p = overlay.requestFullscreen();
-      if (p && p.catch) p.catch(function () { overlay.dataset.fs = ""; });
-    }
   }
   function hide() {
     overlay.hidden = true;
-    overlay.dataset.fs = "";
     document.body.classList.remove("lightbox-open");
     if (lastFocused && lastFocused.focus) lastFocused.focus();
   }
-  function close() {
-    if (document.fullscreenElement && document.exitFullscreen) document.exitFullscreen();
-    else hide();
-  }
+  function close() { hide(); }
   function step(delta) { if (images.length > 1) show(current + delta); }
   images.forEach(function (image, i) {
     image.classList.add("lightboxable");
     image.setAttribute("tabindex", "0");
     image.setAttribute("role", "button");
-    image.setAttribute("aria-label", (image.alt ? image.alt + " — " : "") + "click to view full screen");
-    image.title = "Click to view full screen";
+    image.setAttribute("aria-label", (image.alt ? image.alt + " — " : "") + "click to enlarge");
+    image.title = "Click to enlarge";
     image.addEventListener("click", function () { open(i); });
     image.addEventListener("keydown", function (e) {
       if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(i); }

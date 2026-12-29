@@ -1,308 +1,108 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Byte Invasion</title>
-    <link rel="stylesheet" href="../style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Byte Invasion — a Space Invaders-inspired arcade shooter built with C++ and Unreal Engine 5 by Mijon Mohammed.">
+<title>Byte Invasion | Mijon — Game Developer Portfolio</title>
+<link rel="stylesheet" href="../style.css">
 </head>
-
 <body>
-
-<header>
-    <h1>Byte Invasion</h1>
-    <p>Digitize. Destroy. Survive.</p>
-
-    <nav>
-        <a href="../index.html" class="home-button">← Back to Portfolio</a>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="../index.html">Mijon<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../cv/cv.html">CV</a>
+      <a href="https://github.com/mijon17" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mijon-mohammed-620544286/" target="_blank" rel="noopener">LinkedIn</a>
     </nav>
+  </div>
 </header>
-
-
-<!-- Hero -->
-<section class="project-hero">
-
-    <img src="../images/ByteInvasionBanner.png"
-         alt="Byte Invasion Promotional Banner"
-         class="project-banner">
-
-</section>
-
-
-<!-- About -->
-<section>
-
-    <h2>About</h2>
-
-    <p>
-        Inspired by the classic <strong>Space Invaders</strong>,
-        <strong>Byte Invasion</strong> is a modern take on the arcade
-        shooter genre, developed using <strong>C++ and Unreal Engine 5</strong>.
-    </p>
-
-    <p>
-        The project was created to explore gameplay programming and the
-        development of a complete arcade-style gameplay loop. The game
-        features player movement and shooting, enemy formations, projectile
-        combat, multiple levels, UI systems, and gameplay feedback.
-    </p>
-
-    <p>
-        I was responsible for the programming and implementation of the
-        game's core systems, including <strong>player controls, enemy
-        behaviour, projectile systems, collision detection, combat,
-        UI, level progression, audio, and visual effects</strong>.
-    </p>
-
-</section>
-
-
-<!-- Main Components -->
-<section>
-
-    <div class="project-info-box">
-
-        <h2>Main Components</h2>
-
-        <div class="components-grid">
-
-            <div class="component">
-                <h3>Player Character</h3>
-                <p>
-                    Player movement, input handling and shooting mechanics.
-                </p>
-            </div>
-
-            <div class="component">
-                <h3>Enemy System</h3>
-                <p>
-                    Enemy formations, movement patterns and behaviour.
-                </p>
-            </div>
-
-            <div class="component">
-                <h3>Projectile System</h3>
-                <p>
-                    Projectile spawning, movement, collision and impact handling.
-                </p>
-            </div>
-
-            <div class="component">
-                <h3>Combat System</h3>
-                <p>
-                    Damage handling, hit detection and enemy destruction.
-                </p>
-            </div>
-
-            <div class="component">
-                <h3>Level System</h3>
-                <p>
-                    Multiple levels with progression and increasing difficulty.
-                </p>
-            </div>
-
-            <div class="component">
-                <h3>UI System</h3>
-                <p>
-                    HUD elements, player health, score and gameplay feedback.
-                </p>
-            </div>
-
-            <div class="component">
-                <h3>Visual Effects</h3>
-                <p>
-                    Niagara-based effects used to enhance combat and gameplay feedback.
-                </p>
-            </div>
-
-            <div class="component">
-                <h3>Audio</h3>
-                <p>
-                    Gameplay audio and sound effects integrated into the game systems.
-                </p>
-            </div>
-
-        </div>
-
+<main>
+  <div class="project-hero">
+    <div class="wrap">
+      <a class="back-link" href="../index.html#projects">&larr; Back to Projects</a>
+      <h1>Byte Invasion</h1>
+      <p class="tagline">Digitize. Destroy. Survive.</p>
+      <ul class="chips"><li class="chip">Unreal Engine 5</li><li class="chip">C++</li><li class="chip">Blueprint</li><li class="chip">Arcade</li></ul>
+      <img class="project-banner" src="../images/ByteInvasionBanner.png" alt="Byte Invasion promotional banner">
+      <div class="meta-bar"><div class="meta-item"><span class="meta-label">Engine</span><span class="meta-value">Unreal Engine 5</span></div><div class="meta-item"><span class="meta-label">Language</span><span class="meta-value">C++</span></div><div class="meta-item"><span class="meta-label">Role</span><span class="meta-value">Gameplay Programmer</span></div><div class="meta-item"><span class="meta-label">Genre</span><span class="meta-value">Arcade Shooter</span></div></div>
     </div>
-
+  </div>
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>About</h2></div>
+    <div class="prose"><p>Inspired by the classic <strong>Space Invaders</strong>, <strong>Byte Invasion</strong> is a modern take on the arcade shooter genre, developed using <strong>C++ and Unreal Engine 5</strong>.</p>
+      <p>The project was created to explore gameplay programming and the development of a complete arcade-style gameplay loop. The game features player movement and shooting, enemy formations, projectile combat, multiple levels, UI systems, and gameplay feedback.</p>
+      <p>I was responsible for the programming and implementation of the game's core systems, including <strong>player controls, enemy behaviour, projectile systems, collision detection, combat, UI, level progression, audio, and visual effects</strong>.</p></div>
+  </div>
 </section>
-
-
-<!-- Asset Disclaimer -->
-<section>
-
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Main Components</h2></div>
+    <div class="components-grid"><div class="component"><h3>Player Character</h3><p>Player movement, input handling and shooting mechanics.</p></div><div class="component"><h3>Enemy System</h3><p>Enemy formations, movement patterns and behaviour.</p></div><div class="component"><h3>Projectile System</h3><p>Projectile spawning, movement, collision and impact handling.</p></div><div class="component"><h3>Combat System</h3><p>Damage handling, hit detection and enemy destruction.</p></div><div class="component"><h3>Level System</h3><p>Multiple levels with progression and increasing difficulty.</p></div><div class="component"><h3>UI System</h3><p>HUD elements, player health, score and gameplay feedback.</p></div><div class="component"><h3>Visual Effects</h3><p>Niagara-based effects used to enhance combat and gameplay feedback.</p></div><div class="component"><h3>Audio</h3><p>Gameplay audio and sound effects integrated into the game systems.</p></div></div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Asset Disclaimer</h2></div>
     <div class="asset-disclaimer">
-
-        <h2>Asset Disclaimer</h2>
-
-        <p>
-            This project contains selected third-party assets. These assets
-            are used in accordance with their respective licences and are not
-            claimed as original artwork. The gameplay programming, systems and
-            implementation were created by me.
-        </p>
-
-
-        <div class="asset-entry">
-
-            <h3>Cute Enemy - Slime</h3>
-
-            <p>
-                Created by <strong>Lucrecia Ferrari</strong> and licensed under
-                <strong>Creative Commons Attribution 4.0 International (CC BY 4.0)</strong>.
-            </p>
-
-            <p>
-                <strong>Asset:</strong>
-                <a href="https://www.fab.com/s/dda73c9da9d0" target="_blank">
-                    FAB Asset Page
-                </a>
-            </p>
-
-            <p>
-                <strong>Licence:</strong>
-                <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank">
-                    Creative Commons Attribution 4.0
-                </a>
-            </p>
-
-            <p>
-                <strong>Modification:</strong>
-                Material modified for use within this project.
-            </p>
-
-        </div>
-
-
-        <div class="asset-entry">
-
-            <h3>Player Tank</h3>
-
-            <p>
-                Player Tank asset provided as part of the
-                <strong>Unreal Engine 5 C++ Game Development (Fully Updated in 5.6)</strong>
-                course by GameDev.TV.
-            </p>
-
-            <p>
-                <strong>Course:</strong>
-                <a href="https://www.udemy.com/course/unrealcourse/" target="_blank">
-                    Unreal Engine 5 C++ Game Development
-                </a>
-            </p>
-
-            <p>
-                <strong>Creator:</strong>
-                <a href="https://gamedev.tv/" target="_blank">
-                    GameDev.TV
-                </a>
-            </p>
-
-            <p>
-                Special thanks to GameDev.TV for permission to use this asset
-                within the project.
-            </p>
-
-        </div>
-
+      <p>This project contains selected third-party assets. These assets are used in accordance with their respective licences and are not claimed as original artwork. The gameplay programming, systems and implementation were created by me.</p>
+      <div class="asset-entry">
+        <h3>Cute Enemy - Slime</h3>
+        <p>Created by <strong>Lucrecia Ferrari</strong> and licensed under <strong>Creative Commons Attribution 4.0 International (CC BY 4.0)</strong>.</p>
+        <p><strong>Asset:</strong> <a href="https://www.fab.com/s/dda73c9da9d0" target="_blank" rel="noopener">FAB Asset Page</a></p>
+        <p><strong>Licence:</strong> <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">Creative Commons Attribution 4.0</a></p>
+        <p><strong>Modification:</strong> Material modified for use within this project.</p>
+      </div>
+      <div class="asset-entry">
+        <h3>Player Tank</h3>
+        <p>Player Tank asset provided as part of the <strong>Unreal Engine 5 C++ Game Development (Fully Updated in 5.6)</strong> course by GameDev.TV.</p>
+        <p><strong>Course:</strong> <a href="https://www.udemy.com/course/unrealcourse/" target="_blank" rel="noopener">Unreal Engine 5 C++ Game Development</a></p>
+        <p><strong>Creator:</strong> <a href="https://gamedev.tv/" target="_blank" rel="noopener">GameDev.TV</a></p>
+        <p>Special thanks to GameDev.TV for permission to use this asset within the project.</p>
+      </div>
     </div>
-
+  </div>
 </section>
-
-
-<!-- Skills -->
-<section>
-
-    <h2>Skills Used</h2>
-
-    <div class="skills-container">
-
-        <div class="skill">
-            <div class="skill-icon">
-                <img src="../images/icons/unreal.png"
-                     alt="Unreal Engine 5">
-            </div>
-            <p>Unreal Engine 5</p>
-        </div>
-
-        <div class="skill">
-            <div class="skill-icon">
-                <img src="../images/icons/cpp.png"
-                     alt="C++">
-            </div>
-            <p>C++</p>
-        </div>
-
-        <div class="skill">
-            <div class="skill-icon">
-                <img src="../images/icons/blueprint.png"
-                     alt="Blueprint">
-            </div>
-            <p>Blueprint</p>
-        </div>
-
-        <div class="skill">
-            <div class="skill-icon">
-                <img src="../images/icons/github.png"
-                     alt="GitHub">
-            </div>
-            <p>Git / GitHub</p>
-        </div>
-
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Skills Used</h2></div>
+    <div class="skills-container"><div class="skill"><div class="skill-icon"><img src="../images/icons/unreal.png" alt="Unreal Engine 5 logo"></div><p>Unreal Engine 5</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/cpp.png" alt="C++ logo"></div><p>C++</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/blueprint.png" alt="Blueprint logo"></div><p>Blueprint</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/github.png" alt="Git / GitHub logo"></div><p>Git / GitHub</p></div></div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Media</h2></div>
+    <div class="placeholder-box">
+      <strong>Media coming soon</strong>
+      <p>Screenshots and gameplay video for this project will be added here.</p>
     </div>
-
+  </div>
 </section>
-
-
-<!-- Development Video -->
-<section>
-
-    <h2>Development Showcase</h2>
-
-    <video class="project-video" controls>
-        <source src="../videos/astest.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-
-</section>
-
-
-<!-- Development Screenshots -->
-<section>
-
-    <h2>Development Screenshots</h2>
-
-    <div class="screenshot-grid">
-
-        <img src="../images/ByteInvasionScreenshot1.png"
-             alt="Byte Invasion Unreal Engine development">
-
-        <img src="../images/ByteInvasionScreenshot2.png"
-             alt="Byte Invasion gameplay programming">
-
-        <img src="../images/ByteInvasionScreenshot3.png"
-             alt="Byte Invasion enemy systems">
-
-        <img src="../images/ByteInvasionScreenshot4.png"
-             alt="Byte Invasion Unreal Engine development">
-
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Links</h2></div>
+    <div class="link-list">
+      <span class="btn btn-disabled" aria-disabled="true">GitHub Repository — coming soon</span>
+      <span class="btn btn-disabled" aria-disabled="true">Playable Build — coming soon</span>
     </div>
-
+  </div>
 </section>
-
-
-<!-- Links -->
-<section>
-
-    <h2>Links</h2>
-
-    <p>
-        <a href="#" target="_blank">GitHub Repository</a>
-        |
-        <a href="#" target="_blank">Playable Build</a>
-    </p>
-
-</section>
-
-
+</main>
+<footer>
+  <div class="wrap">
+    <p>&copy; 2026 Mijon Mohammed</p>
+    <nav aria-label="Footer">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../cv/cv.html">CV</a>
+      <a href="https://github.com/mijon17" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mijon-mohammed-620544286/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

@@ -3,84 +3,144 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Mijon Mohammed, game developer specialising in gameplay programming with Unity, C++ and Unreal Engine.">
 <title>Mijon | Game Developer Portfolio</title>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header>
-<h1>Mijon</h1>
-<p>Game Developer | Unity | C++ | Unreal Engine</p>
-<nav>
-<a href="#projects">Projects</a>
-<a href="#about">About</a>
-<a href=https://github.com/mijon17>GitHub</a>
-<a href="https://www.linkedin.com/in/mijon-mohammed-620544286/">LinkedIn</a>
-<a href= "cv/cv.html">CV</a>
-</nav>
+<header class="site-nav">
+  <div class="wrap">
+    <a class="brand" href="index.html">Mijon<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="cv/cv.html">CV</a>
+      <a href="https://github.com/mijon17" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mijon-mohammed-620544286/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
 </header>
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Game Developer Portfolio</p>
+        <h1>Mijon Mohammed</h1>
+        <p class="role-line"><b>Gameplay Programmer</b> | Unity | C++ | Unreal Engine</p>
+        <p class="hero-intro">Aspiring gameplay programmer and Game Development graduate specialising in gameplay programming, Unity development, and C++. I enjoy creating gameplay systems, prototypes, and immersive player experiences.</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#projects">View Projects</a>
+          <a class="btn" href="https://github.com/mijon17" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/mijon-mohammed-620544286/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="cv/cv.html">CV</a>
+        </div>
+      </div>
+      <img class="hero-photo" src="images/mijon.jpg" alt="Portrait of Mijon Mohammed">
+    </div>
+  </div>
 
-<section id="about">
-<h2>About Me</h2>
-<img src="images/mijon.jpg" style="max-width:25%; height:auto;">
-<p>
-I am a Game Development graduate specialising in gameplay programming,
-Unity development, and C++. I enjoy creating gameplay systems,
-prototypes, and immersive player experiences.
-</p>
-</section>
+  <section class="block" id="about">
+    <div class="wrap">
+      <div class="section-head"><h2>About Me</h2></div>
+      <div class="prose">
+        <p>I am an aspiring <strong>gameplay programmer</strong> and Game Development graduate specialising in <strong>gameplay programming</strong>, <strong>Unity development</strong>, and <strong>C++</strong>. I enjoy creating gameplay systems, prototypes, and immersive player experiences.</p>
+        <p>This portfolio showcases my game development work created over the last three years while studying <strong>Games Computing at the University of Lincoln</strong>, where I graduated with a <strong>2:1 BSc</strong>. Throughout my degree I focused heavily on Unity, building projects that explore gameplay programming, systems design, AI behaviour, UI/UX, and polished player experiences.</p>
+        <p>I am currently expanding my skill set by learning <strong>Unreal Engine and C++</strong>, with a focus on understanding engine architecture, memory management, and modern gameplay programming patterns.</p>
+      <p class="placeholder-text">More about my background and core skills coming soon.</p>
+      </div>
+    </div>
+  </section>
 
-<section id="projects">
-<h2>Projects</h2>
+  <section class="block" id="skills">
+    <div class="wrap">
+      <div class="section-head"><h2>Skills</h2></div>
+      <div class="skills-container"><div class="skill"><div class="skill-icon"><img src="images/icons/unreal.png" alt="Unreal Engine 5 logo"></div><p>Unreal Engine 5</p><p class="skill-note">C++ gameplay</p></div><div class="skill"><div class="skill-icon"><img src="images/icons/cpp.png" alt="C++ logo"></div><p>C++</p></div><div class="skill"><div class="skill-icon"><img src="images/icons/blueprint.png" alt="Blueprint logo"></div><p>Blueprint</p></div><div class="skill"><div class="skill-icon" aria-hidden="true"><strong>Un</strong></div><p>Unity</p><p class="skill-note">C# gameplay</p></div><div class="skill"><div class="skill-icon"><img src="images/icons/github.png" alt="Git / GitHub logo"></div><p>Git / GitHub</p><p class="skill-note">Version control</p></div></div>
+    </div>
+  </section>
 
-<div class="project-container">
-
-<div class="project-card">
-<img src="images/sanguine.png" alt="Project Sanguine">
-<h3>Team Project - Project Sanguine - Unity</h3>
-<p>2D Dark Fantasy Souls-like prototype created in Unity.</p>
-<p><strong>Role:</strong> Gameplay Programmer</p>
-<a href="projects/project-sanguine.html">View Project</a>
-</div>
-
-<div class="project-card">
-<img src="images/frogger.png" alt="Frogger Remake">
-<h3>Poggers (Frogger Remake) - Unity</h3>
-<p>Classic arcade remake featuring a dynamic day/night cycle.</p>
-<a href="projects/frogger.html">View Project</a>
-</div>
-
-<div class="project-card">
-<h3>SDL C++ Game Engine</h3>
-<p>A custom game engine built from scratch using SDL and C++.</p>
-<a href="projects/game-engine.html">View Project</a>
-</div>
-
-<div class="project-card">
-<h3>Dissertation Project - Unity</h3>
-<p>A Unity research project exploring how guided versus player-driven skill progression affects player engagement, enjoyment, and satisfaction.</p>
-<a href="projects/game-engine.html">View Project</a>
-</div>
-
-<div class="project-card">
-<h3>Desert Jumper - Unreal Engine</h3>
-<p>First finished project in Unreal Engine 5 creating a platformer</p>
-<a href="projects/game-engine.html">View Project</a>
-</div>
-
-<div class="project-card">
-<h3>Byte Invasion - Unreal Engine 5</h3>
-<p>Creating a Space Invaders Clone with a digitized theme!</p>
-<a href="projects/byte-invasion.html">View Project</a>
-</div>
-
-
-</div>
-</section>
-
+  <section class="block" id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Projects</h2>
+        <p>Unity and Unreal Engine projects from my degree and personal development — gameplay systems, prototypes, and engine work.</p>
+      </div>
+      <div class="project-container">
+      <article class="project-card">
+        <div class="card-media media-sanguine" aria-hidden="true">Project Sanguine</div>
+        <div class="card-body">
+          <h3>Team Project — Project Sanguine</h3>
+          <ul class="chips"><li class="chip">Unity</li><li class="chip">C#</li><li class="chip">Team Project</li></ul>
+          <p>2D Dark Fantasy Souls-like prototype created in Unity.</p>
+          <p class="card-role"><strong>Role:</strong> Gameplay Programmer</p>
+          <a class="card-link" href="projects/project-sanguine.html">View Project</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="card-media media-frogger" aria-hidden="true">Poggers</div>
+        <div class="card-body">
+          <h3>Poggers (Frogger Remake)</h3>
+          <ul class="chips"><li class="chip">Unity</li><li class="chip">C#</li><li class="chip">Arcade</li></ul>
+          <p>Classic arcade remake featuring a dynamic day/night cycle.</p>
+          
+          <a class="card-link" href="projects/frogger.html">View Project</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="card-media media-engine" aria-hidden="true">SDL Engine</div>
+        <div class="card-body">
+          <h3>SDL C++ Game Engine</h3>
+          <ul class="chips"><li class="chip">C++</li><li class="chip">SDL</li></ul>
+          <p>A custom game engine built from scratch using SDL and C++.</p>
+          
+          <a class="card-link" href="projects/game-engine.html">View Project</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="card-media media-dissertation" aria-hidden="true">Dissertation</div>
+        <div class="card-body">
+          <h3>Dissertation Project</h3>
+          <ul class="chips"><li class="chip">Unity</li><li class="chip">C#</li><li class="chip">Research</li></ul>
+          <p>A Unity research project exploring how guided versus player-driven skill progression affects player engagement, enjoyment, and satisfaction.</p>
+          
+          <a class="card-link" href="projects/dissertation.html">View Project</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="card-media media-desert" aria-hidden="true">Desert Jumper</div>
+        <div class="card-body">
+          <h3>Desert Jumper</h3>
+          <ul class="chips"><li class="chip">Unreal Engine 5</li><li class="chip">Platformer</li></ul>
+          <p>First finished project in Unreal Engine 5, creating a platformer.</p>
+          
+          <a class="card-link" href="projects/desert-jumper.html">View Project</a>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="card-media has-img"><img src="images/ByteInvasionBanner.png" alt="Byte Invasion banner"></div>
+        <div class="card-body">
+          <h3>Byte Invasion</h3>
+          <ul class="chips"><li class="chip">Unreal Engine 5</li><li class="chip">C++</li><li class="chip">Arcade</li></ul>
+          <p>Creating a Space Invaders clone with a digitized theme!</p>
+          <p class="card-role"><strong>Role:</strong> Gameplay Programmer</p>
+          <a class="card-link" href="projects/byte-invasion.html">View Project</a>
+        </div>
+      </article>
+      
+      </div>
+    </div>
+  </section>
+</main>
 <footer>
-<p>© 2026 Mijon</p>
+  <div class="wrap">
+    <p>&copy; 2026 Mijon Mohammed</p>
+    <nav aria-label="Footer">
+      <a href="index.html#projects">Projects</a>
+      <a href="cv/cv.html">CV</a>
+      <a href="https://github.com/mijon17" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/mijon-mohammed-620544286/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </div>
 </footer>
-
 </body>
 </html>

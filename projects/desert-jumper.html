@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Desert Jumper — a platformer and first finished project in Unreal Engine 5, by Mijon Mohammed.">
+<meta name="description" content="Desert Jumper — my first Unreal Engine 5 platformer game using C++, by Mijon Mohammed.">
 <title>Desert Jumper | Mijon — Game Developer Portfolio</title>
 <link rel="stylesheet" href="../style.css">
 </head>
@@ -26,38 +26,60 @@
     <div class="wrap">
       <a class="back-link" href="../index.html#projects">&larr; Back to Projects</a>
       <h1>Desert Jumper</h1>
-      <p class="tagline">A platformer built in Unreal Engine 5</p>
-      <ul class="chips"><li class="chip">Unreal Engine 5</li><li class="chip">Platformer</li></ul>
-      
+      <p class="tagline">My first Unreal Engine 5 platformer game, built using C++</p>
+      <ul class="chips"><li class="chip">Unreal Engine 5</li><li class="chip">C++</li><li class="chip">Platformer</li></ul>
       <div class="meta-bar"><div class="meta-item"><span class="meta-label">Engine</span><span class="meta-value">Unreal Engine 5</span></div><div class="meta-item"><span class="meta-label">Language</span><span class="meta-value">C++ / Blueprint</span></div><div class="meta-item"><span class="meta-label">Role</span><span class="meta-value">Gameplay Programmer</span></div><div class="meta-item"><span class="meta-label">Genre</span><span class="meta-value">Platformer</span></div></div>
     </div>
   </div>
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>About</h2></div>
-    <div class="prose"><p>First finished project in Unreal Engine 5, creating a platformer.</p>
-      <p class="placeholder-text">Full write-up coming soon — details about this project will be added here.</p></div>
+    <div class="prose">
+      <p>Desert Jumper is my first platformer project in <strong>Unreal Engine 5</strong>, built while learning the engine with <strong>C++</strong>. The project was a great opportunity to apply C++ programming concepts while learning how gameplay systems are built in Unreal Engine.</p>
+      <p>I built a complete game from start to finish, including moving and rotating platforms, a player instruction screen, background music, and a finish flag to complete the level. This is just the beginning of my Unreal Engine journey, and I'm excited to continue building more games and expanding my C++ skills.</p>
+    </div>
   </div>
 </section>
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>Main Components</h2></div>
-    <div class="components-grid"><div class="component"><h3>Player Character</h3><p><span class="placeholder-text">Details coming soon.</span></p></div><div class="component"><h3>Platforming Mechanics</h3><p><span class="placeholder-text">Details coming soon.</span></p></div><div class="component"><h3>Level Design</h3><p><span class="placeholder-text">Details coming soon.</span></p></div><div class="component"><h3>UI System</h3><p><span class="placeholder-text">Details coming soon.</span></p></div></div>
+    <div class="components-grid">
+      <div class="component"><h3>Platform Mover Component</h3><p>A reusable component that gives platforms smooth back-and-forth movement with automatic direction reversal. Overshoot is prevented by correcting the platform's position before it reverses direction.</p></div>
+      <div class="component"><h3>Platform Rotation</h3><p>Platforms can also rotate, implemented using <code>AddActorLocalRotation()</code> and <code>FRotator</code>.</p></div>
+      <div class="component"><h3>Movement Code Organisation</h3><p>Movement logic is refactored into dedicated functions to improve code organisation and maintainability, applying encapsulation by separating movement behaviour from the <code>Tick()</code> function.</p></div>
+      <div class="component"><h3>Frame Rate-Independent Movement</h3><p>Movement uses <code>DeltaTime</code> so platforms move consistently regardless of frame rate, with platform movement tracked using <code>FVector::Dist()</code> and debugging through <code>UE_LOG()</code> to monitor movement and platform behaviour.</p></div>
+      <div class="component"><h3>Game Flow &amp; Finish Flag</h3><p>A complete game from start to finish, including a finish flag that completes the level when the player reaches it.</p></div>
+      <div class="component"><h3>Instruction Screen &amp; Input</h3><p>A player instruction screen at the start of the game explains the controls and objective: W, A, S, D to move, Spacebar to jump, and a quick quit feature allowing players to exit the game by pressing the ESC key.</p></div>
+      <div class="component"><h3>Audio</h3><p>Background music integrated to enhance the gameplay experience.</p></div>
+    </div>
   </div>
 </section>
-
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>What I Learned</h2></div>
+    <div class="prose">
+      <p>This project strengthened my understanding of Unreal Engine's gameplay framework, actor transforms, vector mathematics, frame rate independence, gameplay flow, UI implementation, audio integration, input handling, and writing cleaner, more modular C++ code.</p>
+    </div>
+  </div>
+</section>
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>Skills Used</h2></div>
-    <div class="skills-container"><div class="skill"><div class="skill-icon"><img src="../images/icons/unreal.png" alt="Unreal Engine 5 logo"></div><p>Unreal Engine 5</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/blueprint.png" alt="Blueprint logo"></div><p>Blueprint</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/github.png" alt="Git / GitHub logo"></div><p>Git / GitHub</p></div></div>
+    <div class="skills-container"><div class="skill"><div class="skill-icon"><img src="../images/icons/unreal.png" alt="Unreal Engine 5 logo"></div><p>Unreal Engine 5</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/cpp.png" alt="C++ logo"></div><p>C++</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/blueprint.png" alt="Blueprint logo"></div><p>Blueprint</p></div><div class="skill"><div class="skill-icon"><img src="../images/icons/github.png" alt="Git / GitHub logo"></div><p>Git / GitHub</p></div></div>
   </div>
 </section>
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>Media</h2></div>
-    <div class="placeholder-box">
-      <strong>Media coming soon</strong>
-      <p>Screenshots and gameplay video for this project will be added here.</p>
+    <video class="project-video" controls preload="metadata" poster="../images/desert-jumper-thumbnail.jpg" src="../videos/desert-jumper.mp4"></video>
+    <p class="media-caption">Gameplay — Desert Jumper</p>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Asset Disclaimer</h2></div>
+    <div class="asset-disclaimer">
+      <p>Visual assets used in this project, including the environment and player character, were sourced from Unreal Engine/Fab and are not original artwork created by me. My work focused on the C++ gameplay programming, platform movement systems, player/gameplay logic, UI, audio integration and overall implementation.</p>
     </div>
   </div>
 </section>

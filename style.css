@@ -382,6 +382,21 @@ section.block:last-of-type { padding-bottom: 64px; }
 .component h3 { margin: 0 0 8px; font-size: 1.05rem; }
 .component p { margin: 0; color: var(--muted); font-size: 0.96rem; }
 
+.project-video {
+    width: 100%;
+    display: block;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+    background: #000;
+}
+
+.media-caption {
+    color: var(--muted);
+    font-size: 0.92rem;
+    margin: 10px 0 0;
+    text-align: center;
+}
+
 .placeholder-box {
     border: 1.5px dashed #3a4a61;
     border-radius: var(--radius);

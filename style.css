@@ -448,6 +448,29 @@ section.block:last-of-type { padding-bottom: 64px; }
 .cv-section li { margin-bottom: 4px; }
 .cv-dates { color: var(--accent); font-weight: 700; font-size: 0.9rem; }
 
+/* ---------- Screenshot gallery ---------- */
+
+.screenshot-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 18px;
+}
+
+.screenshot-grid figure { margin: 0; }
+
+.screenshot-grid img {
+    width: 100%;
+    display: block;
+    border-radius: var(--radius);
+    border: 1px solid var(--border);
+}
+
+.screenshot-grid figcaption {
+    color: var(--muted);
+    font-size: 0.9rem;
+    margin-top: 8px;
+}
+
 /* ---------- Footer ---------- */
 
 footer {

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="DEADZONE: Poly Zombie Survival — third-person zombie survival in Unreal Engine 5 C++, by Mijon Mohammed.">
 <title>DEADZONE: Poly Zombie Survival | Mijon — Game Developer Portfolio</title>
-<link rel="stylesheet" href="../style.css?v=3">
+<link rel="stylesheet" href="../style.css?v=4">
 </head>
 <body>
 <header class="site-nav">
@@ -47,13 +47,13 @@
   <div class="wrap">
     <div class="section-head"><h2>Main Components</h2></div>
     <div class="components-grid">
-      <div class="component"><h3>Third-Person Player</h3><p>Over-shoulder third-person character with move, sprint, aim, shoot and reload, a hitscan automatic rifle, health, respawns and a HUD showing health, ammo, respawns left, kill count and crosshair with hit marker. Two-handed rifle grip uses smoothed two-bone IK so both hands stay on the weapon.</p></div>
-      <div class="component"><h3>Shambler</h3><p>The standard zombie: runs at the player and melees with a visible wind-up, damage and cooldown, with a health bar above its head.</p></div>
-      <div class="component"><h3>Shrieker</h3><p>A bloated special zombie that stops and screams, then explodes — radial damage and knockback if you are caught close. Shooting her down also sets off the explosion.</p></div>
-      <div class="component"><h3>Brute</h3><p>A tank zombie with far more health, an overhead ground-slam attack with knockback, and an enrage at low health that makes him faster.</p></div>
+      <div class="component"><img class="component-img" src="../images/deadzone-comp-player.jpg" alt="Third-person player character" loading="lazy"><h3>Third-Person Player</h3><p>Over-shoulder third-person character with move, sprint, aim, shoot and reload, a hitscan automatic rifle, health, respawns and a HUD showing health, ammo, respawns left, kill count and crosshair with hit marker. Two-handed rifle grip uses smoothed two-bone IK so both hands stay on the weapon.</p></div>
+      <div class="component"><img class="component-img" src="../images/deadzone-comp-shambler.jpg" alt="Shambler zombie" loading="lazy"><h3>Shambler</h3><p>The standard zombie: runs at the player and melees with a visible wind-up, damage and cooldown, with a health bar above its head.</p></div>
+      <div class="component"><img class="component-img" src="../images/deadzone-comp-shrieker.jpg" alt="Shrieker zombie" loading="lazy"><h3>Shrieker</h3><p>A bloated special zombie that stops and screams, then explodes — radial damage and knockback if you are caught close. Shooting her down also sets off the explosion.</p></div>
+      <div class="component"><img class="component-img" src="../images/deadzone-comp-brute.jpg" alt="Brute zombie" loading="lazy"><h3>Brute</h3><p>A tank zombie with far more health, an overhead ground-slam attack with knockback, and an enrage at low health that makes him faster.</p></div>
       <div class="component"><h3>Editor Tunables</h3><p>Player health, gun damage, fire rate and ammo, move and sprint speed, and per-enemy health, damage, speed and attack cooldown — plus Shrieker explosion damage/radius and Brute slam/enrage — are all editable in the Details panel on the placed actors.</p></div>
       <div class="component"><h3>Audio — MetaSounds</h3><p>Sound effects and music loops are wrapped as MetaSounds with distance attenuation and spatialisation for zombie, weapon and footstep sounds.</p></div>
-      <div class="component"><h3>Particle Effects</h3><p>Textured blood splatter, droplets and mist on hits and deaths, muzzle flash, tracers, subtle bullet-impact dust and sparks, shell ejection and a red Shrieker explosion.</p></div>
+      <div class="component"><img class="component-img" src="../images/deadzone-comp-blood.jpg" alt="Blood splatter particle effect" loading="lazy"><h3>Particle Effects</h3><p>Textured blood splatter, droplets and mist on hits and deaths, muzzle flash, tracers, subtle bullet-impact dust and sparks, shell ejection and a red Shrieker explosion.</p></div>
       <div class="component"><h3>Game Flow</h3><p>Kill a zombie and the next one spawns, cycling Shambler, Shrieker and Brute. Die and you respawn at the centre with brief protection, up to three times, then game over with restart.</p></div>
     </div>
   </div>
@@ -77,12 +77,12 @@
     <div class="section-head"><h2>Media</h2></div>
     <p class="media-caption">Gameplay video — coming soon</p>
     <div class="screenshot-grid">
-      <figure><img src="../images/deadzone-aim.jpg" alt="Player aiming the rifle two-handed in DEADZONE" loading="lazy"><figcaption>Two-handed aim</figcaption></figure>
+      <figure><img src="../images/deadzone-aim.jpg" alt="Player aiming the rifle two-handed at a Shambler zombie" loading="lazy"><figcaption>Two-handed aim at a zombie</figcaption></figure>
       <figure><img src="../images/deadzone-shambler.jpg" alt="Shambler zombie chasing the player with a health bar above its head" loading="lazy"><figcaption>Shambler</figcaption></figure>
-      <figure><img src="../images/deadzone-brute.jpg" alt="Brute zombie in the arena" loading="lazy"><figcaption>Brute</figcaption></figure>
-      <figure><img src="../images/deadzone-shrieker.jpg" alt="Aftermath of a Shrieker explosion in the arena" loading="lazy"><figcaption>Shrieker aftermath</figcaption></figure>
-      <figure><img src="../images/deadzone-blood.jpg" alt="Red blood effect in the arena during gameplay" loading="lazy"><figcaption>Blood effects</figcaption></figure>
-      <figure><img src="../images/deadzone-rifle.jpg" alt="Close view of the player holding the rifle with both hands" loading="lazy"><figcaption>Rifle grip</figcaption></figure>
+      <figure><img src="../images/deadzone-shrieker.jpg" alt="Shrieker zombie alive before she explodes" loading="lazy"><figcaption>Shrieker</figcaption></figure>
+      <figure><img src="../images/deadzone-brute.jpg" alt="Player aiming at the Brute zombie with a hit marker" loading="lazy"><figcaption>Aiming at the Brute</figcaption></figure>
+      <figure><img src="../images/deadzone-blood.jpg" alt="Red blood splatter and impact decal effects" loading="lazy"><figcaption>Blood effects</figcaption></figure>
+      <figure><img src="../images/deadzone-arena.jpg" alt="DEADZONE arena and HUD in the packaged build" loading="lazy"><figcaption>Arena and HUD</figcaption></figure>
     </div>
   </div>
 </section>

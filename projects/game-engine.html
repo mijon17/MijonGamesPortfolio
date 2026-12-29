@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="A custom game engine built from scratch using SDL and C++ by Mijon Mohammed.">
-<title>SDL C++ Game Engine | Mijon — Game Developer Portfolio</title>
-<link rel="stylesheet" href="../style.css?v=3">
+<meta name="description" content="GNATTER — SDL C++ Game Engine from scratch. Mijon Mohammed made his own C++ game engine from scratch with SDL and built a 60-second 2D game on it.">
+<title>GNATTER | SDL C++ Game Engine from Scratch | Mijon — Game Developer Portfolio</title>
+<link rel="stylesheet" href="../style.css?v=6">
 </head>
 <body>
 <header class="site-nav">
@@ -25,24 +25,80 @@
   <div class="project-hero">
     <div class="wrap">
       <a class="back-link" href="../index.html#projects">&larr; Back to Projects</a>
-      <h1>SDL C++ Game Engine</h1>
-      <p class="tagline">A custom game engine built from scratch</p>
-      <ul class="chips"><li class="chip">C++</li><li class="chip">SDL</li><li class="chip">Engine Programming</li></ul>
+      <h1>GNATTER</h1>
+      <p class="tagline"><strong>SDL C++ Game Engine from scratch</strong> — I made my own C++ game engine from scratch, then built Gnatter on it</p>
+      <ul class="chips"><li class="chip">C++</li><li class="chip">SDL</li><li class="chip">Engine Programming</li><li class="chip">Built From Scratch</li></ul>
+      <img class="project-banner" src="../images/gnatter-banner.jpg" alt="Gnatter banner — title screen and gameplay">
       
-      <div class="meta-bar"><div class="meta-item"><span class="meta-label">Engine</span><span class="meta-value">Custom (SDL)</span></div><div class="meta-item"><span class="meta-label">Language</span><span class="meta-value">C++</span></div><div class="meta-item"><span class="meta-label">Role</span><span class="meta-value">Engine Programmer</span></div><div class="meta-item"><span class="meta-label">Type</span><span class="meta-value">Solo Project</span></div></div>
+      <div class="meta-bar"><div class="meta-item"><span class="meta-label">Engine</span><span class="meta-value">My own C++ engine (SDL), from scratch</span></div><div class="meta-item"><span class="meta-label">Language</span><span class="meta-value">C++</span></div><div class="meta-item"><span class="meta-label">Role</span><span class="meta-value">Engine Programmer</span></div><div class="meta-item"><span class="meta-label">Type</span><span class="meta-value">Solo Project</span></div></div>
     </div>
   </div>
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>About</h2></div>
-    <div class="prose"><p>A custom engine developed from scratch using SDL and C++.</p>
-      <p class="placeholder-text">Full write-up coming soon — details about this project will be added here.</p></div>
+    <div class="prose"><p><strong>Gnatter</strong> is a 60-second, single-screen 2D game built on a custom game engine I developed from scratch using <strong>SDL2 and C++</strong> — no ready-made engine. It is my own take on a Frogger-style game, starring a bug: a gnat. I created the window and renderer myself, then built the systems a game needs around them: input handling, the gameplay loop, sprite and square entities, collision detection, a score system, a timer, and audio.</p>
+      <p>The game opens on the Gnatter splash screen, with the controls printed to the console, then drops into blue, portrait gameplay. Moving up the screen gains score, while the black blocks move left and right in a Space Invaders style. Colliding with a block costs score, plays a sound effect and resets the player back to the start; if the score drops below zero, the player dies and loses. Reaching the white winning sprite at the end wins the game.</p>
+      <p>Music and sound effects were added to make a simple game more exciting, using SDL_mixer for audio and SDL_image for sprites. One problem I worked through was sprite collision areas being larger than the visible sprite, so collisions could trigger before the player appeared to touch an enemy.</p>
+      <p>Building my own engine taught me what Unity and Unreal are doing underneath: creating the window, polling events every frame, updating entities, clearing and presenting the renderer, and keeping frame timing under control. Controls: arrow keys to move, F for fullscreen, M to mute audio, Escape to quit.</p></div>
   </div>
 </section>
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>Main Components</h2></div>
-    <div class="components-grid"><div class="component"><h3>Rendering</h3><p><span class="placeholder-text">Details coming soon.</span></p></div><div class="component"><h3>Input Handling</h3><p><span class="placeholder-text">Details coming soon.</span></p></div><div class="component"><h3>Game Loop</h3><p><span class="placeholder-text">Details coming soon.</span></p></div><div class="component"><h3>Entity / Component System</h3><p><span class="placeholder-text">Details coming soon.</span></p></div></div>
+    <div class="components-grid">
+      <div class="component"><h3>Window &amp; Renderer</h3><p>SDL is initialised and a resizable 600×800 portrait window is created, with an accelerated renderer drawing to it. The Gnatter splash texture is loaded with SDL_image and presented before gameplay starts.</p><pre><code>window = SDL_CreateWindow("Gnatter", 0, 0,
+    window_width, window_height,
+    SDL_WINDOW_RESIZABLE);
+SDL_Renderer* renderer =
+    SDL_CreateRenderer(window, -1,
+        SDL_RENDERER_ACCELERATED);</code></pre></div>
+      <div class="component"><h3>Input Handling</h3><p>Events are polled every frame with SDL_PollEvent. Arrow keys move the player, F switches to fullscreen, M mutes the music, and Escape quits.</p><pre><code>while (SDL_PollEvent(&amp;_event)) {
+    if (_event.type == SDL_QUIT)
+        running = true;
+    if (_event.type == SDL_KEYDOWN) {
+        switch (_event.key.keysym.sym) {
+        case SDLK_ESCAPE: /* quit */ break;
+        case SDLK_f: /* fullscreen */ break;
+        case SDLK_m: Mix_HaltMusic(); break;
+        }
+    }
+}</code></pre></div>
+      <div class="component"><h3>Gameplay Loop</h3><p>The main loop clears the renderer, moves and renders the squares, takes player input, checks collisions, updates and renders the player, then presents the frame — with performance-counter timing and a delay to pace frames.</p><pre><code>while (!running) {
+    Uint64 start = SDL_GetPerformanceCounter();
+    SDL_RenderClear(renderer);
+    aSquare.Movement();
+    aSquare.Render(renderer);
+    player.Input();
+    player.Update();
+    player.Render(renderer);
+    SDL_RenderPresent(renderer);
+    // frame pacing with SDL_Delay(...)
+}</code></pre></div>
+      <div class="component"><h3>Entity / Component System</h3><p>Game objects are built as component-style classes with the same lifecycle — Init, Input, Update, Render — so entities like the player sprite and platform squares are created, updated and drawn in a consistent way.</p><pre><code>class MM_Sprite {
+public:
+    void Init(int x, int y, int w, int h);
+    void Input();
+    void Update();
+    void Render(SDL_Renderer* renderer);
+    void Load(SDL_Renderer* renderer,
+              std::string filepath);
+    bool CollSquare(MM_Square s);
+};</code></pre></div>
+      <div class="component"><h3>Sprites &amp; Squares</h3><p>MM_Sprite loads textures (the player/gnat) and tracks position, frame size and score. MM_Square holds an SDL_Rect with position, size and colour, plus its own Movement, Update and Render — these form the black platforms in the level.</p><pre><code>aSquare.Init(300, 500, 150, 20);
+aSquare1.Init(300, 200, 150, 30);
+player.Load(renderer, "Content/Gnat.png");
+player.Init(100, 700, 100, 100);
+if (player.CollSquare(aSquare)) {
+    Mix_PlayChannel(1, moveSound, 0);
+}</code></pre></div>
+      <div class="component"><h3>Timer &amp; Audio</h3><p>A timer class tracks ticks for the score/timer output and ends the run at the time limit. SDL_mixer loads music and sound effects, with volume control and a mute key.</p><pre><code>Mix_OpenAudio(22050, MIX_DEFAULT_FORMAT,
+              2, 4096);
+music = Mix_LoadMUS("Content/music.mp3");
+Mix_PlayMusic(music, -1);
+if (aTimer.getTicks() &gt;= 60000) {
+    running = true;
+}</code></pre></div>
+    </div>
   </div>
 </section>
 
@@ -55,9 +111,16 @@
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>Media</h2></div>
-    <div class="placeholder-box">
-      <strong>Media coming soon</strong>
-      <p>Screenshots and gameplay video for this project will be added here.</p>
+    <video class="project-video" controls preload="metadata" poster="../images/gnatter-title.jpg">
+      <source src="../videos/gnatter-gameplay.mp4" type="video/mp4">
+    </video>
+    <div class="screenshot-grid">
+      <figure><img src="../images/gnatter-title.jpg" alt="Gnatter title screen"><figcaption>Gnatter title screen</figcaption></figure>
+      <figure><img src="../images/gnatter-gameplay.jpg" alt="Gnatter gameplay with player, enemy and platforms"><figcaption>Gameplay — player, enemy and platforms</figcaption></figure>
+      <figure><img src="../images/gnatter-platforms.jpg" alt="Gnatter platform squares in the level"><figcaption>Platform squares</figcaption></figure>
+      <figure><img src="../images/gnatter-enemy.jpg" alt="Gnat enemy close to the player"><figcaption>Enemy close to the player</figcaption></figure>
+      <figure><img src="../images/gnatter-console.jpg" alt="Console output showing score, timer and collision detection"><figcaption>Score, timer and collision output</figcaption></figure>
+      <figure><img src="../images/gnatter-code.jpg" alt="SDL C++ code for audio, sprites and rendering"><figcaption>SDL code — audio, sprites and rendering</figcaption></figure>
     </div>
   </div>
 </section>

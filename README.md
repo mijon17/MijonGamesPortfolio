@@ -1,4 +1,7 @@
 # MijonGamesPortfolio
+
+![DEADZONE: Poly Zombie Survival](images/deadzone-banner.jpg)
+
 Games Development Unity / Unreal Engine
 This portfolio showcases my game development work created over the last three years while studying Games Computing at the University of Lincoln. Throughout my degree I’ve focused heavily on Unity, building projects that explore gameplay programming, systems design, AI behaviour, UI/UX, and polished player experiences.
 

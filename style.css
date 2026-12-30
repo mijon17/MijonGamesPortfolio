@@ -236,13 +236,19 @@ section.block:last-of-type { padding-bottom: 64px; }
 
 /* ---------- Project cards ---------- */
 
+/* Flex (not grid) so the last row centres itself at any project
+   count — 7, 8, 10 cards all look intentional, with no empty
+   grid slots. Cards keep a fixed share of the row width, so a
+   lone last card is the same size as the rest, just centred. */
 .project-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 22px;
 }
 
 .project-card {
+    flex: 0 1 calc((100% - 44px) / 3);
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
@@ -511,12 +517,21 @@ footer nav a:hover { color: var(--text); }
 
 /* ---------- Responsive ---------- */
 
+/* Project cards: 3 across on desktop, 2 on tablet, 1 on phone.
+   The centred last row works the same at every size. */
+@media (max-width: 900px) {
+    .project-card { flex-basis: calc((100% - 22px) / 2); }
+}
+
+@media (max-width: 640px) {
+    .project-card { flex-basis: 100%; }
+}
+
 @media (max-width: 760px) {
     .hero { padding: 48px 0 44px; }
     .hero .wrap { grid-template-columns: 1fr; gap: 30px; }
     .hero-photo { width: 160px; height: 160px; }
     section.block { padding-top: 42px; }
-    .project-container { grid-template-columns: 1fr; }
     .components-grid { grid-template-columns: 1fr; }
 }
 

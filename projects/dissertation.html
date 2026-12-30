@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Dissertation research project exploring how guided versus player-driven skill progression affects player engagement, enjoyment, and satisfaction.">
-<title>Dissertation Project | Mijon — Game Developer Portfolio</title>
-<link rel="stylesheet" href="../style.css?v=3">
+<meta name="description" content="Path of Desolation — a Unity dungeon crawler built as a dissertation research artefact exploring how guided versus player-driven skill progression affects player experience.">
+<title>Path of Desolation | Mijon — Game Developer Portfolio</title>
+<link rel="stylesheet" href="../style.css?v=8">
 </head>
 <body>
 <header class="site-nav">
@@ -25,9 +25,10 @@
   <div class="project-hero">
     <div class="wrap">
       <a class="back-link" href="../index.html#projects">&larr; Back to Projects</a>
-      <h1>Dissertation Project</h1>
-      <p class="tagline">Guided vs player-driven skill progression in Unity</p>
-      <ul class="chips"><li class="chip">Unity</li><li class="chip">C#</li><li class="chip">Research</li></ul>
+      <h1>Path of Desolation</h1>
+      <p class="tagline">A Unity dungeon crawler testing guided vs player-driven skill progression</p>
+      <ul class="chips"><li class="chip">Unity</li><li class="chip">C#</li><li class="chip">Dissertation Research</li><li class="chip">2 Levels + Boss</li></ul>
+      <img class="project-banner" src="../images/path-of-desolation-banner.jpg" alt="Path of Desolation main menu — START highlighted green on hover beside the player character">
       
       <div class="meta-bar"><div class="meta-item"><span class="meta-label">Engine</span><span class="meta-value">Unity</span></div><div class="meta-item"><span class="meta-label">Language</span><span class="meta-value">C#</span></div><div class="meta-item"><span class="meta-label">Role</span><span class="meta-value">Researcher &amp; Programmer</span></div><div class="meta-item"><span class="meta-label">Type</span><span class="meta-value">Dissertation</span></div></div>
     </div>
@@ -35,8 +36,8 @@
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>About</h2></div>
-    <div class="prose"><p>A Unity research project exploring how guided versus player-driven skill progression affects player engagement, enjoyment, and satisfaction.</p>
-      <p>The project involved building a Unity game supporting guided and unguided player experiences, studying and recording test subjects to analyse the effects of guided gameplay, and comparing player experiences using recorded data.</p>
+    <div class="prose"><p><strong>Path of Desolation</strong> is a small top-down dungeon crawler I built in Unity as the playable artefact for my dissertation research into how guided versus player-driven skill progression affects player engagement, enjoyment, and satisfaction.</p>
+      <p>It is a complete little game loop in its own right: a main menu, <strong>two dungeon levels</strong> of skeleton enemies, ability points earned from kills, two interchangeable skill systems, and a final <strong>boss level</strong> against Satan and his fireball attacks. Building a real game around the research mattered — participants needed genuine combat, progression and stakes for the comparison between the two skill systems to mean anything.</p>
       <p>My final-year dissertation at the University of Lincoln (April 2023) asked: <strong>how does guided skill-progression affect player experience compared to player choice?</strong> I built a game artefact with two versions of a skill-progression system — one that guides the player, and a second that gives the player freedom to choose any skills — then assessed both using the Player Experience Inventory (PXI) to measure enjoyment.</p>
       <p>The study looked at the contrast between guided progression (tutorials, the "meta", battle-pass style formulas) and personalised player builds, and how each affects engagement and satisfaction.</p>
       <p>Ten participants played through the game with both skill systems, then completed a questionnaire based on the Player Experience Inventory (PXI) and a follow-up interview. The guided system highlighted a recommended path in green while still letting players pick other skills; the unguided system left every choice entirely to the player, with ability points earned by defeating enemies.</p></div>
@@ -44,11 +45,36 @@
 </section>
 <section class="block">
   <div class="wrap">
-    <div class="section-head"><h2>Main Components</h2></div>
-    <div class="components-grid"><div class="component"><h3>Guided Progression System</h3><p>A skill tree that guides the player along a highlighted path, using colour to showcase the recommended route while still allowing choice.</p></div><div class="component"><h3>Player-Driven Progression System</h3><p>An unguided version of the skill system giving the player freedom to choose any skills and build their own way.</p></div><div class="component"><h3>Playtesting &amp; Data Collection</h3><p>Human-participant study with 10 participants playing both systems, measuring player experience with a Player Experience Inventory (PXI) questionnaire and follow-up interviews.</p></div><div class="component"><h3>Results &amp; Analysis</h3><p>Statistical analysis and discussion of how guided versus player-driven progression affected enjoyment, accomplishment and challenge.</p></div></div>
+    <div class="section-head"><h2>Main Programmed Components</h2></div>
+    <div class="prose"><p>Although this was a research project, the artefact had to be a working game first. These are the main systems I programmed in Unity and C# to make that happen:</p></div>
+    <div class="components-grid">
+      <div class="component"><h3>Guided &amp; Un-guided Skill Systems</h3><p>Two versions of the same six-skill progression system — attack, attack speed, agility and health upgrades bought with ability points earned from defeating enemies. The guided panel highlights a recommended path in green; the un-guided panel leaves every choice to the player. Both feed the same underlying stats, so the only variable in the study was the guidance itself.</p></div>
+      <div class="component"><h3>Player Character &amp; Combat</h3><p>Top-down movement with directional walk and idle animation through the Animator, melee attacking with a timed hitbox, health and damage handling, and stat upgrades that visibly change how the character plays — faster attacks, more movement speed, bigger health pool.</p></div>
+      <div class="component"><h3>Enemy AI</h3><p>Skeleton enemies detect the player within range, chase and attack, and return to their home position when the player moves far enough away — simple state behaviour that keeps encounters fair and stops enemies wandering the whole level. Enemies flash when hit and award ability points on death.</p></div>
+      <div class="component"><h3>Boss Fight</h3><p>A dedicated boss level against Satan: a larger health pool, ranged fireball projectiles fired at the player, hit reactions and boss music, acting as the final test of whichever build the player has chosen.</p></div>
+      <div class="component"><h3>Levels, Menus &amp; Game Flow</h3><p>Main menu with start and quit options that highlight on hover, two dungeon levels leading into the boss level, doors between rooms, a health HUD, and game-over flow — the structure that turned the research idea into a complete, playable artefact participants could finish.</p></div>
+      <div class="component"><h3>Playtesting &amp; Data Collection</h3><p>Human-participant study with 10 participants playing both skill systems, measuring player experience with a Player Experience Inventory (PXI) questionnaire and follow-up interviews, then analysing the results statistically.</p></div>
+    </div>
+    <div class="prose"><p><em>Note on the current build: the original game and systems were programmed by me for the dissertation in 2023. I revived the project in 2026 from an older recovered copy; the guided/un-guided panels were recreated to match my original design and the game was polished (attack feel, knockback, balance, camera consistency and the boss fireball) with AI assistance, working in my original coding style.</em></p></div>
   </div>
 </section>
 
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Research Method — Player Experience Inventory (PXI)</h2></div>
+    <div class="prose">
+      <p>To compare the two skill systems fairly, I measured player experience with the <strong>Player Experience Inventory (PXI)</strong> rather than relying on opinion alone. The PXI looks at experience on two levels: <strong>functional consequences</strong> — the immediate experience of playing, such as ease of control, progress feedback, audiovisual appeal, clarity of goals and challenge — and <strong>psychosocial consequences</strong> — the second-order feelings that follow, such as mastery, curiosity, immersion, autonomy and meaning. Together they build towards overall enjoyment.</p>
+      <p>That model fitted this study well: changing only the skill-system guidance let me see whether guidance mainly helped the functional side (clearer goals, easier progression) while free choice mainly strengthened the psychosocial side (autonomy, mastery and immersion).</p>
+    </div>
+    <figure style="margin:26px 0 0">
+      <img data-lightbox src="../images/desolation-pxi-model.png" alt="Redrawn diagram of the Player Experience Inventory model: Path of Desolation's guided versus un-guided skill systems feed functional consequences (ease of control, progress feedback, audiovisual appeal, clarity of goals and rules, challenge), then psychosocial consequences (mastery, curiosity, immersion, autonomy, meaning), then overall enjoyment" style="width:100%;border-radius:14px;border:1px solid #26303f">
+      <figcaption class="media-caption">The PXI theoretical model as applied to this study — diagram redrawn and adapted by me for this portfolio, not the original PXI Bench graphic. Click to enlarge.</figcaption>
+    </figure>
+    <div class="prose">
+      <p><strong>Research reference:</strong> Vanden Abeele, V., Spiel, K., Nacke, L., Johnson, D. &amp; Gerling, K. (2020). <em>Development and validation of the Player Experience Inventory: A scale to measure player experiences at the level of functional and psychosocial consequences.</em> International Journal of Human-Computer Studies, 135, 102370. <a href="https://doi.org/10.1016/j.ijhcs.2019.102370" target="_blank" rel="noopener">doi.org/10.1016/j.ijhcs.2019.102370</a> · <a href="https://playerexperienceinventory.org/instrument" target="_blank" rel="noopener">PXI Bench — Theoretical model</a></p>
+    </div>
+  </div>
+</section>
 <section class="block">
   <div class="wrap">
     <div class="section-head"><h2>Key Findings</h2></div>
@@ -70,10 +96,28 @@
   <div class="wrap">
     <div class="section-head"><h2>Media</h2></div>
     <div class="screenshot-grid">
-      <figure><img src="../images/dissertation-1.jpg" alt="Gameplay showing the player, enemies and the six skill ability buttons"><figcaption>Gameplay — abilities as buttons for the player to interact with (ATK, HP, Agility and attack speed upgrades).</figcaption></figure>
-      <figure><img src="../images/dissertation-2.jpg" alt="The un-guided skill panel beside gameplay"><figcaption>The un-guided skill system — players spend ability points on any skills they choose.</figcaption></figure>
-      <figure><img src="../images/dissertation-3.jpg" alt="The guided skill tree interface with the recommended path highlighted in green"><figcaption>The guided skill tree — the recommended path is highlighted in green to showcase the guided route.</figcaption></figure>
-      <figure><img src="../images/dissertation-storyboard.jpg" alt="Five-panel hand-drawn storyboard showing ability gained, guided skill choices, movement, HP and attack upgrades, and chosen skills"><figcaption>Hand-drawn storyboard — guided vs chosen skill progression, from gaining abilities to the boss fight.</figcaption></figure>
+      <figure><img src="../images/desolation-main-menu.jpg" alt="Path of Desolation main menu with START highlighted green on hover and QUIT below, beside the player character"><figcaption>Main menu — Start and Quit beside the player character, with the hovered option highlighting green.</figcaption></figure>
+      <figure><img src="../images/desolation-guided.jpg" alt="The guided skill panel with six skills and the recommended choice highlighted in green"><figcaption>The guided skill system — the recommended path is highlighted in green, while still letting the player choose.</figcaption></figure>
+      <figure><img src="../images/desolation-unguided.jpg" alt="The un-guided skill panel beside dungeon gameplay"><figcaption>The un-guided skill system — players spend ability points on any skills they choose.</figcaption></figure>
+      <figure><img src="../images/desolation-gameplay.jpg" alt="Combat gameplay with the player character melee-attacking a skeleton enemy, health HUD at 180 of 200"><figcaption>Combat — melee attacking a skeleton enemy in the dungeon, with the health HUD showing damage taken.</figcaption></figure>
+      <figure><img src="../images/desolation-boss.jpg" alt="The Satan boss fight, firing a large animated fireball at the player character"><figcaption>Boss level — Satan firing his oversized animated fireball at the player, the final test of the player's build.</figcaption></figure>
+      <figure><img src="../images/desolation-storyboard.jpg" alt="Five-panel hand-drawn storyboard showing ability gained, guided skill choices, the boss, chosen skills and enjoyment"><figcaption>Hand-drawn storyboard — guided vs chosen skill progression, from gaining abilities to the boss fight.</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="block">
+  <div class="wrap">
+    <div class="section-head"><h2>Asset Credits</h2></div>
+    <div class="prose">
+      <p>Third-party assets used in Path of Desolation, credited to their creators:</p>
+      <p>Player character and main-menu artwork: <a href="https://szadiart.itch.io/rpg-main-character" target="_blank" rel="noopener">RPG Main Character by Szadi art</a><br>
+      Dungeon tileset: <a href="https://rekkimaru.itch.io/dungeon-rpg-tileset" target="_blank" rel="noopener">Dungeon RPG Tileset by Rekkimaru</a><br>
+      Skeleton and boss sprites: <a href="https://pipoya.itch.io/pipoya-free-rpg-character-sprites-32x32" target="_blank" rel="noopener">Pipoya</a><br>
+      Skill icons: <a href="https://craftpix.net/freebies/free-rpg-knight-skill-icons/" target="_blank" rel="noopener">Free RPG Skill Icons for Knight by CraftPix</a><br>
+      Boss fireball effect: <a href="https://xyezawr.itch.io/free-pixel-effects-pack-13-fireballs" target="_blank" rel="noopener">Free Pixel Effects Pack #13 - Fireballs by XYEzawr</a><br>
+      Font: <a href="https://tinyworlds.itch.io/free-pixel-font-thaleah" target="_blank" rel="noopener">Thaleah Fat by Rick Hoppmann / Tiny Worlds</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a><br>
+      Menu and level music: <a href="https://escalonamusic.itch.io/action-rpg-music-free" target="_blank" rel="noopener">Action RPG Music Free by Escalona Music</a><br>
+      Boss music: Epic Boss Fight Loop by Esteban Mercado / Esteban_M</p>
     </div>
   </div>
 </section>

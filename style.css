@@ -420,6 +420,106 @@ section.block:last-of-type { padding-bottom: 64px; }
 
 .placeholder-text { color: var(--muted); font-style: italic; }
 
+/* ---------- About: core skills ---------- */
+
+.about-subhead {
+    font-size: 1.25rem;
+    margin: 38px 0 18px;
+}
+
+.core-skills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.core-skill {
+    background: linear-gradient(160deg, var(--surface-2), var(--surface));
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.core-skill:hover { transform: translateY(-3px); border-color: #36455c; }
+
+.core-skill h4 {
+    margin: 0 0 8px;
+    font-size: 1.02rem;
+}
+
+.core-skill h4::before {
+    content: "";
+    display: block;
+    width: 28px;
+    height: 3px;
+    border-radius: 2px;
+    margin-bottom: 12px;
+    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+}
+
+.core-skill p { margin: 0; color: var(--muted); font-size: 0.94rem; }
+
+.about-note {
+    color: var(--muted);
+    max-width: 46em;
+    margin: 20px 0 0;
+    font-size: 0.96rem;
+}
+
+@media (max-width: 900px) {
+    .core-skills { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 560px) {
+    .core-skills { grid-template-columns: 1fr; }
+}
+
+/* ---------- Hero stats strip ---------- */
+
+.hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 30px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.hero-stats li {
+    border: 1px solid var(--border);
+    background: rgba(22, 28, 38, 0.72);
+    border-radius: 999px;
+    padding: 7px 16px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.hero-stats b { color: var(--text); }
+
+/* ---------- Sleek polish ---------- */
+
+::selection { background: rgba(76, 194, 255, 0.35); color: #fff; }
+
+.project-card:hover, .skill:hover {
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+
+.skill { transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
+.skill:hover { transform: translateY(-3px); border-color: #36455c; }
+
+.hero-photo {
+    border-color: rgba(76, 194, 255, 0.45);
+    box-shadow: 0 18px 44px rgba(0, 0, 0, 0.45), 0 0 0 6px rgba(76, 194, 255, 0.08);
+}
+
+a:focus-visible, .btn:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
 .asset-disclaimer {
     background: var(--surface);
     border: 1px solid var(--border);
